@@ -19,6 +19,7 @@ alias diff="diff --color=always"
 
 # k8s and task aliases
 alias k="kubectl"
+alias kns="kubectl config set-context --current --namespace "
 
 # changing directories when misspelled or just .. instead of cd ..:
 shopt -s cdspell
