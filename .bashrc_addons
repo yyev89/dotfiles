@@ -11,3 +11,11 @@ complete -C /usr/bin/terraform terraform
 # Kubernetes autocomplete:
 source <(kubectl completion bash)
 complete -o default -F __start_kubectl k
+
+# default editor:
+export EDITOR='vim'
+export VISUAL='vim'
+
+# AWS cli:
+export PATH="$PATH:/home/legrey/.local/bin"
+complete -C '/home/legrey/.local/bin/aws_completer' aws
