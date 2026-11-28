@@ -1,5 +1,5 @@
 filetype plugin indent on " Enable filetype-specific auto indentation
-colorscheme slate
+colorscheme habamax
 syntax on
 
 set number                " Show line numbers
@@ -13,4 +13,4 @@ set hlsearch              " Highlight search results
 set wildmenu              " Enable command-line completion menu
 set t_Co=256              " Use 256-color terminal (if supported)
 set nocompatible          " Disable VI compatibility
-set scrolloff=5           " Keep 5 lines visible above and below the cursor
+set scrolloff=4           " Keep 4 lines visible above and below the cursor
